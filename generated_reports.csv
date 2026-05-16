@@ -1,0 +1,369 @@
+subject_id,true_report,generated_report
+10000032,"Findings: There is no focal consolidation, pleural effusion or pneumothorax.  Bilateral nodular opacities that most likely represent nipple shadows. The cardiomediastinal silhouette is normal.  Clips project over the left lung, potentially within the breast. The imaged upper abdomen is unremarkable. Chronic deformity of the posterior left sixth and seventh ribs are noted. Impression: No acute cardiopulmonary process.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac silhouette is normal in size. The mediastinal silhouette is unremarkable. There are no acute osseous abnormalities. IMPRESSION:
+No acute cardiopulmonary process."
+10000764,"Findings: PA and lateral views of the chest provided.   The lungs are adequately aerated.  There is a focal consolidation at the left lung base adjacent to the lateral hemidiaphragm. There is mild vascular engorgement. There is bilateral apical pleural thickening.  The cardiomediastinal silhouette is remarkable for aortic arch calcifications. The heart is top normal in size. Impression: Focal consolidation at the left lung base, possibly representing aspiration or pneumonia.  Central vascular engorgement.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear except for linear atelectasis in the right lung base. There is a small left pleural effusion. The heart size is normal. The mediastinal contours are normal. There is no pneumothorax. IMPRESSION:
+1. Small left pleural effusion. 2. Linear atelectasis in the right lung base."
+10000898,"Findings: PA and lateral views of the chest provided.   Lung volumes are somewhat low. There is no focal consolidation, effusion, or pneumothorax. The cardiomediastinal silhouette is normal. Imaged osseous structures are intact.  No free air below the right hemidiaphragm is seen. Impression: No acute intrathoracic process.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMPRESSION:
+No acute cardiopulmonary process."
+10000980,"Findings:  Impression: Compared to chest radiographs since ___, most recently one ___.  Previous mild pulmonary edema and possible concurrent pneumonia has all cleared.  Heart is top-normal size, improved, and pleural effusions have resolved.  Right hilar vessels are still enlarged, perhaps due to pulmonary arterial hypertension.  Lateral view shows atherosclerotic coronary calcification in the left circumflex.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMPRESSION:
+No acute cardiopulmonary process."
+10001038,"Findings: PA and lateral views of the chest provided.  The lungs are well aerated.  There is no focal consolidation, effusion, or pneumothorax. The cardiomediastinal silhouette is normal. Imaged osseous structures are intact.  No free air below the right hemidiaphragm is seen. Impression: No acute intrathoracic process.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMPRESSION:
+Normal chest X-ray.
+
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMP"
+10001122,Findings:  Impression: The lung volumes are normal.  No evidence of TB or other parenchymal changes.  Mild elevation of the left hemidiaphragm.  No pleural effusions.  No pneumonia.  The lateral radiograph shows evidence of anterior ligament calcification at the anterior aspect of the thoracic spine.  Status post cholecystectomy.,"
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac silhouette is normal in size. The mediastinal silhouette is unremarkable. There is no evidence of acute bony abnormality. IMPRESSION:
+No acute cardiopulmonary process."
+10001176,"Findings: The heart is normal in size.  The mediastinal and hilar contours appear within normal limits.  Each hilum is mildly prominent, probably suggesting mild prominence of central pulmonary vessels, but there is no frank congestive heart failure.  No focal opacification is seen aside from streaky left lower lung opacity suggesting minor atelectasis.  There is no pleural effusion or pneumothorax.  Bony structures are unremarkable. Impression: Mild perihilar prominence, suspected to represent mildly prominent pulmonary vessels without definite pneumonia.  Streaky left basilar opacification seen only on the frontal view is probably due to minor atelectasis or scarring.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Affiliation:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMPRESSION:
+No acute cardiopulmonary process."
+10001217,"Findings: There is mild left base atelectasis seen on the frontal view without clear correlate on the lateral view.  No definite focal consolidation is seen.  There is no pleural effusion or pneumothorax.  The aorta is slightly tortuous. The cardiac silhouette is not enlarged.  There is no overt pulmonary edema. Impression: Mild left base atelectasis.  Otherwise, no acute cardiopulmonary process.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Affiliation:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMPRESSION:
+No acute cardiopulmonary process."
+10001401,"Findings:  Impression: No previous images.  Nasogastric tube extends to the mid body of the stomach, be for coiling on itself so that the tip lies close to the esophagogastric junction.  For more optimal positioning, the to would have to be pulled back almost 10 cm and then hopefully redirected toward the lower stomach. Cardiac silhouette is within normal limits and there is no vascular congestion, pleural effusion, or acute focal pneumonia.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lung volumes are low. The heart size is normal. The mediastinal contours are normal. There is no pleural effusion or pneumothorax. There is a nasogastric tube in place. There is mild atelectasis at the left lung base. IMPRESSION:
+1. Low lung volumes. 2. Mild atelectasis at the left lung base."
+10001851,Findings: Frontal and lateral views of the chest were obtained.  There is mild basilar atelectasis without evidence of focal consolidation.  No pleural effusion or pneumothorax is seen.  There is minimal biapical pleural thickening.  Cardiac silhouette is top normal with likely adjacent epicardial fat pad.  The aorta is calcified and tortuous.  Some degenerative changes are seen along the spine. Impression: No acute cardiopulmonary process.,"
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMPRESSION:
+No acute cardiopulmonary process."
+10001884,"Findings: The lungs are hyperinflated but clear without consolidation.  Biapical scarring is again noted, worse on the right.  Cardiomediastinal silhouette is within normal limits.  No acute osseous abnormalities. Impression: No acute cardiopulmonary process.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac silhouette is normal in size. The mediastinal silhouette is unremarkable. IMPRESSION:
+No acute cardiopulmonary process."
+10002013,Findings:  Impression: ,"
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear except for linear atelectasis in the left lower lobe. The heart size is normal. There is no pleural effusion or pneumothorax. Post-sternotomy wires are noted. IMPRESSION:
+Left lower lobe atelectasis."
+10002131,"Findings: Frontal and lateral chest radiographs demonstrate bilateral pleural effusions, which make evaluation of the cardiomediastinal silhouette difficulty.  These effusions are large on the right and small on the left.  There is no definite focal consolidation, although evaluation is limited secondary to these effusions.  No pneumothorax is appreciated.  The visualized upper abdomen is unremarkable. Impression: Bilateral pleural effusions, large on the right and small on the left.  No definite focal consolidation identified, although evaluation is limited secondary to these effusions.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+There is a moderate to large right pleural effusion with associated atelectasis of the right lower lobe. There is a small left pleural effusion with associated atelectasis of the left lower lobe. The heart size is normal. The mediastinum is normal. There is no pneumothorax. The visualized osseous structures are normal. IMPRESSION:
+Moderate to large right pleural effusion with associated atelectasis of the right lower lobe."
+10002557,"Findings: The heart is mildly enlarged with a left ventricular configuration. There is mild unfolding of the thoracic aorta. The cardiac, mediastinal and hilar contours appear stable. There is a small eventration of the right hemidiaphragm. The lungs appear clear. Mild degenerative changes are similar along the visualized thoracic spine. Right breast is absent. Impression: No evidence of acute cardiopulmonary disease.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Affiliation:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. No pleural effusion or pneumothorax is seen. IMPRESSION:
+No acute cardiopulmonary process."
+10002559,"Findings: Mild thoracic scoliosis with subsequent asymmetry of the rib cage.  The lung volumes are normal.  Normal appearance of the cardiac silhouette.  No pleural effusions, no pneumothorax.  No lung parenchymal abnormalities such as pneumonia or pulmonary edema.  Normal size of the cardiac silhouette.  Normal hilar and mediastinal structures. Impression: ","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear without focal consolidation. There is no pleural effusion or pneumothorax. The cardiomediastinal silhouette is normal. IMPRESSION:
+No acute cardiopulmonary process."
+10002804,"Findings:  Impression: No previous images.  The cardiac silhouette is within upper limits of normal in size and there is no evidence of vascular congestion, pleural effusion, or acute focal","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart size is normal. The mediastinal and hilar contours are normal. There is no pleural effusion or pneumothorax. IMPRESSION:
+No acute cardiopulmonary process."
+10002930,Findings: AP upright and lateral views the chest were provided.  Mild left basal atelectasis.  Lungs are otherwise clear.  No signs of pneumonia or edema.  No large effusion or pneumothorax.  Cardiomediastinal silhouette is normal.  Bony structures are intact.  No free air below the right hemidiaphragm. Impression: 1. Mild left basal atelectasis.  Otherwise unremarkable. 2. No definite displaced rib fracture though if there is continued concern dedicated rib series may be performed to further assess.,"
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac silhouette is normal in size. The mediastinal silhouette is unremarkable. The visualized osseous structures are unremarkable. IMPRESSION:
+No acute cardiopulmonary process."
+10003052,Findings: The lung volumes are low.  The lungs are clear without pleural effusion or pneumothorax.  The aorta is unfolded.  The heart size is normal. Impression: Clear lungs.,"
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear without focal consolidation. No pleural effusion or pneumothorax is seen. The cardiac silhouette is normal in size. The mediastinal silhouette is unremarkable. The visualized osseous structures are unremarkable. IMPRESSION:
+No acute cardiopulmonary process."
+10003299,Findings: PA and lateral views of the chest.  Moderate cardiomegaly is increased compared to ___.  No focal consolidation or pneumothorax.  There is slight blunting of the costophrenic angles which may indicate small pleural effusion or scarring.  There is increased density at the perihilar regions which may indicate pulmonary vascular congestion. Impression: Moderate cardiomegaly and mild pulmonary vascular congestion but no edema.  Possible tiny small pleural effusions.  No focal consolidation.,"
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The lungs are clear. The heart is enlarged. The mediastinum is normal. No pleural effusion or pneumothorax is seen. IMPRESSION:
+Cardiomegaly."
+10003637,"Findings:  Impression: In comparison with the study of scratch then no previous images.  Low lung volumes accentuate the enlargement of the cardiac silhouette.  Indistinctness of engorged pulmonary vessels most likely reflects elevation of pulmonary venous pressure.  No definite acute focal pneumonia, though the retrocardiac area is difficult to assess in the absence of a lateral view.","
+<start_of_image>
+
+Generate ONLY ONE
+radiology report.
+
+Format:
+
+Findings:
+Impression:
+Radiologist Name:
+Date:
+
+---
+
+FINDINGS:
+The heart is enlarged. There is pulmonary edema. There is no pneumothorax or pleural effusion. IMPRESSION:
+1. Cardiomegaly. 2. Pulmonary edema."

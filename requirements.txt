@@ -1,0 +1,9 @@
+streamlit>=1.37.0
+transformers>=4.50.0
+accelerate>=1.0.0
+torch>=2.4.0
+faiss-cpu>=1.8.0
+pandas>=2.2.0
+numpy>=1.26.0
+pillow>=10.4.0
+colpali-engine>=0.2.0
